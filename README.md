@@ -1,1 +1,1 @@
-This project analyzes how weather conditions impact airport operations
+This project analyzes how weather conditions impact airport operations! Thats gonna be a cool project!
